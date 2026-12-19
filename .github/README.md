@@ -170,3 +170,7 @@ $promise->wait();
 ## Contributing
 
 Please see [here](../.github/CONTRIBUTING.md) for more details about contributing.
+
+## License
+
+The PERSCOM PHP SDK is open-source software licensed under the [MIT License](../LICENSE.md).
